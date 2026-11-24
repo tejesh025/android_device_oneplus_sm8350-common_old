@@ -332,8 +332,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.thermal-service.qti
 
-# Torch control
-$(call soong_config_set,libcameraservice,ext_lib,//$(LOCAL_PATH)/camera:libcameraservice_extension.yupik)
 
 # Update engine
 PRODUCT_PACKAGES += \
